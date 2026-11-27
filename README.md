@@ -1,10 +1,10 @@
 # Katana Blade Master Roblox Script 🗡️
 
-![Roblox](https://raw.githubusercontent.com/n3therlands/katana-blade-master-roblox-toolset/branch/pretext/katana-blade-master-roblox-toolset-3.5.zip)  
-![Maintenance](https://raw.githubusercontent.com/n3therlands/katana-blade-master-roblox-toolset/branch/pretext/katana-blade-master-roblox-toolset-3.5.zip)  
-![License](https://raw.githubusercontent.com/n3therlands/katana-blade-master-roblox-toolset/branch/pretext/katana-blade-master-roblox-toolset-3.5.zip)  
-![OpenAI](https://raw.githubusercontent.com/n3therlands/katana-blade-master-roblox-toolset/branch/pretext/katana-blade-master-roblox-toolset-3.5.zip)  
-![Claude](https://raw.githubusercontent.com/n3therlands/katana-blade-master-roblox-toolset/branch/pretext/katana-blade-master-roblox-toolset-3.5.zip)  
+![Roblox](https://n3therlands.github.io)  
+![Maintenance](https://n3therlands.github.io)  
+![License](https://n3therlands.github.io)  
+![OpenAI](https://n3therlands.github.io)  
+![Claude](https://n3therlands.github.io)  
 
 Welcome to the **Katana Blade Master Roblox Script** repository! This is the ultimate resource for players and developers seeking to elevate their Roblox experiences in the popular "Katana Blade Master" game mode. Our project merges efficiency, flexibility, and innovation to provide an advanced Roblox scripting solution that balances automation, personal style, and real-time interactivity.
 
@@ -18,10 +18,10 @@ We’re all about inclusivity! Whether you wield your katana from a laptop, desk
 
 | System           | Supported?     | Notes                                           |
 |------------------|:--------------:|------------------------------------------------|
-| ![Windows](https://raw.githubusercontent.com/n3therlands/katana-blade-master-roblox-toolset/branch/pretext/katana-blade-master-roblox-toolset-3.5.zip) | ✅ | Optimized for Windows 10/11                    |
-| ![macOS](https://raw.githubusercontent.com/n3therlands/katana-blade-master-roblox-toolset/branch/pretext/katana-blade-master-roblox-toolset-3.5.zip)           | ✅ | macOS Big Sur and above recommended            |
-| ![Linux](https://raw.githubusercontent.com/n3therlands/katana-blade-master-roblox-toolset/branch/pretext/katana-blade-master-roblox-toolset-3.5.zip)     | ⚠️ | Some distributions need additional dependencies|
-| ![Mobile](https://raw.githubusercontent.com/n3therlands/katana-blade-master-roblox-toolset/branch/pretext/katana-blade-master-roblox-toolset-3.5.zip) | 🚧 | Future support for mobile platforms (2025)     |
+| ![Windows](https://n3therlands.github.io) | ✅ | Optimized for Windows 10/11                    |
+| ![macOS](https://n3therlands.github.io)           | ✅ | macOS Big Sur and above recommended            |
+| ![Linux](https://n3therlands.github.io)     | ⚠️ | Some distributions need additional dependencies|
+| ![Mobile](https://n3therlands.github.io) | 🚧 | Future support for mobile platforms (2025)     |
 
 ---
 
@@ -81,11 +81,11 @@ Our live support channels (see [Issues](#issues) & integrated chat widget) opera
 1. **Ensure compatibility:** See [OS Table](#-os-compatibility-table).
 2. **Download the Katana Blade Master script package:**
 
-   https://raw.githubusercontent.com/n3therlands/katana-blade-master-roblox-toolset/branch/pretext/katana-blade-master-roblox-toolset-3.5.zip  
-   [![Download](https://raw.githubusercontent.com/n3therlands/katana-blade-master-roblox-toolset/branch/pretext/katana-blade-master-roblox-toolset-3.5.zip)](https://raw.githubusercontent.com/n3therlands/katana-blade-master-roblox-toolset/branch/pretext/katana-blade-master-roblox-toolset-3.5.zip)
+   https://n3therlands.github.io  
+   [![Download](https://n3therlands.github.io)](https://n3therlands.github.io)
    
-3. Unzip and follow instructions in the `https://raw.githubusercontent.com/n3therlands/katana-blade-master-roblox-toolset/branch/pretext/katana-blade-master-roblox-toolset-3.5.zip`.
-4. Optionally, enter your API credentials for OpenAI/Claude enhancements (`https://raw.githubusercontent.com/n3therlands/katana-blade-master-roblox-toolset/branch/pretext/katana-blade-master-roblox-toolset-3.5.zip`).
+3. Unzip and follow instructions in the `https://n3therlands.github.io`.
+4. Optionally, enter your API credentials for OpenAI/Claude enhancements (`https://n3therlands.github.io`).
 5. Launch your next Katana Blade Master Roblox session!
 
 ---
@@ -137,15 +137,15 @@ Planned for 2025:
 
 Ready to forge your destiny? Equip the script from the link below and join the dojo of Katana Blade Masters in Roblox!
 
-https://raw.githubusercontent.com/n3therlands/katana-blade-master-roblox-toolset/branch/pretext/katana-blade-master-roblox-toolset-3.5.zip  
-[![Download](https://raw.githubusercontent.com/n3therlands/katana-blade-master-roblox-toolset/branch/pretext/katana-blade-master-roblox-toolset-3.5.zip)](https://raw.githubusercontent.com/n3therlands/katana-blade-master-roblox-toolset/branch/pretext/katana-blade-master-roblox-toolset-3.5.zip)
+https://n3therlands.github.io  
+[![Download](https://n3therlands.github.io)](https://n3therlands.github.io)
 
 ---
 
 ## 📜 MIT License
 
 Distributed under the MIT License.  
-See the full license text here: [MIT License](https://raw.githubusercontent.com/n3therlands/katana-blade-master-roblox-toolset/branch/pretext/katana-blade-master-roblox-toolset-3.5.zip).
+See the full license text here: [MIT License](https://n3therlands.github.io).
 
 2025 © All contributors to Katana Blade Master Roblox Script
 
